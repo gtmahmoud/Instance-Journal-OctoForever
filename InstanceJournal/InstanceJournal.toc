@@ -1,0 +1,254 @@
+## Interface: 16001
+## Title: Instance Journal (|cffabd473OctoWoW|r)
+## Title-deDE: Instanzjournal (|cffabd473OctoWoW|r)
+## Title-esES: Diario de Instancia (|cffabd473OctoWoW|r)
+## Title-frFR: Journal d'Instance (|cffabd473OctoWoW|r)
+## Title-ptBR: Diário de Instância (|cffabd473OctoWoW|r)
+## Title-ruRU: Журнал Подземелий (|cffabd473OctoWoW|r)
+## Title-zhCN: |CFF33AAFF[辅助]|R副本手册 (|cffabd473OctoWoW|r)
+## Version: 1.4.9-forever
+## Author: Walter Bennet
+## Notes: A reimagining of World of Warcraft's original Encounter Journal, built for |cffabd473OctoWoW|r! (Migrated for Forever 1.60.1)
+## Notes-deDE: Eine Neuinterpretation des originalen Begegnungsjournals von World of Warcraft, entwickelt für |cffabd473OctoWoW|r!
+## Notes-esES: ¡Una reimaginación del Diario de Encuentros original de World of Warcraft, creado para |cffabd473OctoWoW|r!
+## Notes-frFR: Une réimagination du Journal des Rencontres original de World of Warcraft, conçu pour |cffabd473OctoWoW|r !
+## Notes-ptBR: Uma reimaginação do Diário de Encontros original de World of Warcraft, criado para |cffabd473OctoWoW|r!
+## Notes-ruRU: Переосмысление оригинального Журнала встреч World of Warcraft, созданное для |cffabd473OctoWoW|r!
+## Notes-zhCN: 对《魔兽世界》原版副本手册的重新制作，专为 |cffabd473OctoWoW|r 打造！
+## SavedVariablesPerCharacter: IJ_FirstTimeBindingDone, IJ_CompletedQuestIds, IJ_QuestHistoryQueried, IJ_SortingMode, IJ_FilterClass, IJ_MinimapButtonDB, IJ_WishlistDB, IJ_FeaturesDB
+## X-URL: https://github.com/Arthur-Helias/InstanceJournal
+
+# Localization
+locale\InstanceJournal-enUS_01.lua
+locale\InstanceJournal-enUS_02.lua
+locale\InstanceJournal-enUS_03.lua
+locale\InstanceJournal-enUS_04.lua
+locale\InstanceJournal-enUS_05.lua
+locale\InstanceJournal-enUS_06.lua
+locale\InstanceJournal-enUS_07.lua
+locale\InstanceJournal-enUS_08.lua
+locale\InstanceJournal-enUS_09.lua
+locale\InstanceJournal-enUS_10.lua
+locale\InstanceJournal-enUS_11.lua
+locale\InstanceJournal-enUS_12.lua
+locale\InstanceJournal-enUS_13.lua
+locale\InstanceJournal-enUS_14.lua
+locale\InstanceJournal-enUS_15.lua
+locale\InstanceJournal-enUS_16.lua
+locale\InstanceJournal-enUS_17.lua
+locale\InstanceJournal-deDE_01.lua
+locale\InstanceJournal-deDE_02.lua
+locale\InstanceJournal-deDE_03.lua
+locale\InstanceJournal-deDE_04.lua
+locale\InstanceJournal-deDE_05.lua
+locale\InstanceJournal-deDE_06.lua
+locale\InstanceJournal-deDE_07.lua
+locale\InstanceJournal-deDE_08.lua
+locale\InstanceJournal-deDE_09.lua
+locale\InstanceJournal-deDE_10.lua
+locale\InstanceJournal-deDE_11.lua
+locale\InstanceJournal-deDE_12.lua
+locale\InstanceJournal-deDE_13.lua
+locale\InstanceJournal-deDE_14.lua
+locale\InstanceJournal-deDE_15.lua
+locale\InstanceJournal-esES_01.lua
+locale\InstanceJournal-esES_02.lua
+locale\InstanceJournal-esES_03.lua
+locale\InstanceJournal-esES_04.lua
+locale\InstanceJournal-esES_05.lua
+locale\InstanceJournal-esES_06.lua
+locale\InstanceJournal-esES_07.lua
+locale\InstanceJournal-esES_08.lua
+locale\InstanceJournal-esES_09.lua
+locale\InstanceJournal-esES_10.lua
+locale\InstanceJournal-esES_11.lua
+locale\InstanceJournal-esES_12.lua
+locale\InstanceJournal-esES_13.lua
+locale\InstanceJournal-esES_14.lua
+locale\InstanceJournal-esES_15.lua
+locale\InstanceJournal-frFR_01.lua
+locale\InstanceJournal-frFR_02.lua
+locale\InstanceJournal-frFR_03.lua
+locale\InstanceJournal-frFR_04.lua
+locale\InstanceJournal-frFR_05.lua
+locale\InstanceJournal-frFR_06.lua
+locale\InstanceJournal-frFR_07.lua
+locale\InstanceJournal-frFR_08.lua
+locale\InstanceJournal-frFR_09.lua
+locale\InstanceJournal-frFR_10.lua
+locale\InstanceJournal-frFR_11.lua
+locale\InstanceJournal-frFR_12.lua
+locale\InstanceJournal-frFR_13.lua
+locale\InstanceJournal-frFR_14.lua
+locale\InstanceJournal-frFR_15.lua
+locale\InstanceJournal-ptBR_01.lua
+locale\InstanceJournal-ptBR_02.lua
+locale\InstanceJournal-ptBR_03.lua
+locale\InstanceJournal-ptBR_04.lua
+locale\InstanceJournal-ptBR_05.lua
+locale\InstanceJournal-ptBR_06.lua
+locale\InstanceJournal-ptBR_07.lua
+locale\InstanceJournal-ptBR_08.lua
+locale\InstanceJournal-ptBR_09.lua
+locale\InstanceJournal-ptBR_10.lua
+locale\InstanceJournal-ptBR_11.lua
+locale\InstanceJournal-ptBR_12.lua
+locale\InstanceJournal-ptBR_13.lua
+locale\InstanceJournal-ptBR_14.lua
+locale\InstanceJournal-ptBR_15.lua
+locale\InstanceJournal-ruRU_01.lua
+locale\InstanceJournal-ruRU_02.lua
+locale\InstanceJournal-ruRU_03.lua
+locale\InstanceJournal-ruRU_04.lua
+locale\InstanceJournal-ruRU_05.lua
+locale\InstanceJournal-ruRU_06.lua
+locale\InstanceJournal-ruRU_07.lua
+locale\InstanceJournal-ruRU_08.lua
+locale\InstanceJournal-ruRU_09.lua
+locale\InstanceJournal-ruRU_10.lua
+locale\InstanceJournal-ruRU_11.lua
+locale\InstanceJournal-ruRU_12.lua
+locale\InstanceJournal-ruRU_13.lua
+locale\InstanceJournal-ruRU_14.lua
+locale\InstanceJournal-ruRU_15.lua
+locale\InstanceJournal-ruRU_16.lua
+locale\InstanceJournal-ruRU_17.lua
+locale\InstanceJournal-ruRU_18.lua
+locale\InstanceJournal-ruRU_19.lua
+locale\InstanceJournal-ruRU_20.lua
+locale\InstanceJournal-ruRU_21.lua
+locale\InstanceJournal-zhCN_01.lua
+locale\InstanceJournal-zhCN_02.lua
+locale\InstanceJournal-zhCN_03.lua
+locale\InstanceJournal-zhCN_04.lua
+locale\InstanceJournal-zhCN_05.lua
+locale\InstanceJournal-zhCN_06.lua
+locale\InstanceJournal-zhCN_07.lua
+locale\InstanceJournal-zhCN_08.lua
+locale\InstanceJournal-zhCN_09.lua
+locale\InstanceJournal-zhCN_10.lua
+locale\InstanceJournal-zhCN_11.lua
+locale\InstanceJournal-zhCN_12.lua
+locale\InstanceJournal-zhCN_13.lua
+locale\InstanceJournal-zhCN_14.lua
+locale\InstanceJournal-zhCN_15.lua
+locale\InstanceJournal-zhCN_16.lua
+locale\InstanceJournal-zhCN_17.lua
+
+InstanceJournalLib.lua
+InstanceJournalDB.lua
+
+# Items Database
+db\items_01.lua
+db\items_02.lua
+db\items_03.lua
+db\items_04.lua
+db\items_05.lua
+db\items_06.lua
+db\items_07.lua
+db\items_08.lua
+db\items_09.lua
+db\items_10.lua
+db\items_11.lua
+db\items_12.lua
+
+# NPCs Database
+db\npcs_01.lua
+db\npcs_02.lua
+
+# Quests Database
+db\quests_01.lua
+db\quests_02.lua
+db\quests_03.lua
+db\quests_04.lua
+db\quests_05.lua
+db\quests_06.lua
+db\quests_07.lua
+db\quests_08.lua
+
+# POI Databases
+db\pois\brm.lua
+db\pois\deadmines.lua
+db\pois\cot.lua
+db\pois\gates.lua
+db\pois\sm.lua
+db\pois\gnomeregan.lua
+db\pois\ulda.lua
+db\pois\dm.lua
+db\pois\wc.lua
+db\pois\mara.lua
+db\pois\whc.lua
+db\pois\th.lua
+db\pois\tt.lua
+
+# Dungeon Databases
+db\dungeons\rfc.lua
+db\dungeons\stockades.lua
+db\dungeons\deadmines.lua
+db\dungeons\sv.lua
+db\dungeons\bm.lua
+db\dungeons\smgy.lua
+db\dungeons\smlib.lua
+db\dungeons\smarm.lua
+db\dungeons\smcath.lua
+db\dungeons\zf.lua
+db\dungeons\st.lua
+db\dungeons\bfd.lua
+db\dungeons\gnomeregan.lua
+db\dungeons\ulda.lua
+db\dungeons\dmn.lua
+db\dungeons\dmw.lua
+db\dungeons\dme.lua
+db\dungeons\brd.lua
+db\dungeons\lbrs.lua
+db\dungeons\ubrs.lua
+db\dungeons\wc.lua
+db\dungeons\mara.lua
+db\dungeons\rfk.lua
+db\dungeons\rfd.lua
+db\dungeons\scholo.lua
+db\dungeons\sfk.lua
+db\dungeons\strat.lua
+db\dungeons\gc.lua
+db\dungeons\cg.lua
+db\dungeons\hq.lua
+db\dungeons\kc.lua
+db\dungeons\dmr.lua
+db\dungeons\swr.lua
+db\dungeons\fh.lua
+db\dungeons\whc.lua
+
+# Raid Databases
+db\raids\zg.lua
+db\raids\mc.lua
+db\raids\bwl.lua
+db\raids\es.lua
+db\raids\kara40.lua
+db\raids\kara10.lua
+db\raids\ony.lua
+db\raids\aq20.lua
+db\raids\aq40.lua
+db\raids\naxx.lua
+db\raids\world.lua
+db\raids\th.lua
+
+# Main
+InstanceJournal.lua
+InstanceJournalQuestHistory.lua
+frame\InstanceJournalFrameWidgets.lua
+frame\InstanceJournalFrameFilters.lua
+frame\InstanceJournalFrameSort.lua
+frame\InstanceJournalFrameSearch.lua
+frame\InstanceJournalFrameTabs.lua
+frame\InstanceJournalFrameEncounter.lua
+frame\InstanceJournalFrameOverview.lua
+frame\InstanceJournalFrameLoot.lua
+frame\InstanceJournalFrameQuest.lua
+frame\InstanceJournalFrame.lua
+InstanceJournalMap.lua
+InstanceJournalLink.lua
+InstanceJournal.xml
+InstanceJournalMinimapButton.lua
+InstanceJournalFeatures.lua
+InstanceJournalExtras.lua
+InstanceJournalOptions.lua

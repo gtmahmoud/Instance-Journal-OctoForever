@@ -1,0 +1,5 @@
+<Bindings>
+	<Binding name="TOGGLEJOURNAL" header="INSTANCEJOURNAL" category="ADDONS">
+		InstanceJournal:ToggleInstanceJournal()
+	</Binding>
+</Bindings>
